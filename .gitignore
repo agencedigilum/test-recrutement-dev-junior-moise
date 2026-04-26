@@ -1,0 +1,11 @@
+# Laravel
+backend-laravel/vendor/
+backend-laravel/.env
+backend-laravel/storage/logs/*
+
+# React
+frontend-react/node_modules/
+
+# Flutter
+flutter_mobile/.dart_tool/
+flutter_mobile/build/
